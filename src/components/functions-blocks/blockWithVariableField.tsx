@@ -2,19 +2,19 @@ import {a11yLight, CodeBlock} from 'react-code-blocks';
 import {Button, TextField, Typography} from '@mui/material';
 import {useState} from 'react';
 
-type BlockWithVariableFieldParams<T, U> = {
+type BlockWithVariableFieldParams = {
     title: string,
     resultTitle: string,
-    startResultValue: T,
-    startVariable: U,
-    func: <T, U>(arg: T) => U,
+    startResultValue: number,
+    startVariable: number,
+    func: (arg: number) => number,
 }
 
-export function BlockWithVariableField({title, resultTitle, func, startResultValue, startVariable}: BlockWithVariableFieldParams<string | number, number>): JSX.Element {
+export function BlockWithVariableField({title, resultTitle, func, startResultValue, startVariable}: BlockWithVariableFieldParams): JSX.Element {
 
-    const [result, setResult] = useState<typeof startResultValue>(startResultValue)
-    const [variable, setVariable] = useState<typeof startVariable>(startVariable)
-    const onClickHandler = () => setResult(func<number, string>(variable))
+    const [result, setResult] = useState(startResultValue)
+    const [variable, setVariable] = useState(startVariable)
+    const onClickHandler = () => setResult(func(variable))
 
     return (
         <div>

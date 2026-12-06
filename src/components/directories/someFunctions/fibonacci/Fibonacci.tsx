@@ -6,9 +6,6 @@ import {getLastBigFibDigit} from './functions/lastDigit';
 import {CopyBlock, a11yLight} from 'react-code-blocks';
 import {BlockWithVariableField} from '@/components/functions-blocks/blockWithVariableField';
 
-
-console.log(simpleFibonacci.toString());
-
 export function Fibonacci(): JSX.Element {
     const [fibArr, setFibArr] = useState<string | undefined>();
     const [fibArrLength, setFibArrLength] = useState<number>(1);
