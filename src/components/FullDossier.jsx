@@ -92,7 +92,7 @@ const style = {
         padding: '0 7px',
         textAlign: 'center'
     },
-    openButton: {
+    backButton: {
         color: '#4AA329',
         border: '1px solid #3BDA00',
         margin: '10px',
@@ -185,7 +185,7 @@ export function FullDossier({ setPage }) {
                 </Box>
 
                 <Box style={style.buttons}>
-                    <Button style={style.openButton} onClick={() => setPage('mainPage')}>Назад</Button>
+                    <Button style={style.backButton} onClick={() => setPage('mainPage')}>Назад</Button>
                 </Box>
             </Box>
         </Box>
