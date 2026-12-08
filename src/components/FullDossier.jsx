@@ -6,6 +6,13 @@ import 'pure-react-carousel/dist/react-carousel.es.css'
 import firstImg from '../images/docs/EVMarc.png'
 import secondImg from '../images/docs/Innopolis.png'
 import thirdImg from '../images/docs/ITMO.png'
+import htmlacademy1 from '../images/docs/htmlacademy1.png'
+import htmlacademy2 from '../images/docs/htmlacademy2.png'
+import htmlacademy3 from '../images/docs/htmlacademy3.png'
+import htmlacademy4 from '../images/docs/htmlacademy4.png'
+import htmlacademy5 from '../images/docs/htmlacademy5.png'
+import htmlacademy6 from '../images/docs/htmlacademy6.png'
+
 import ArrowBackIosIcon from '@mui/icons-material/ArrowBackIos'
 import ArrowForwardIosIcon from '@mui/icons-material/ArrowForwardIos'
 
@@ -94,9 +101,6 @@ const style = {
     },
     backButton: {
         color: '#4AA329',
-        border: '1px solid #3BDA00',
-        margin: '10px',
-        backgroundColor: '#192914'
     },
 }
 
@@ -176,6 +180,13 @@ export function FullDossier({ setPage }) {
                                             </Box>
                                         </Box>
                                     </Slide>
+                                    <Slide>
+                                        <Box sx={{ ...style.slideImage, backgroundImage: `url(${htmlacademy1.src})` }}>
+                                            <Box sx={style.slideContent}>
+                                                <Typography sx={style.slideTitle}>Архитектура ЭВМ</Typography>
+                                            </Box>
+                                        </Box>
+                                    </Slide>
                                 </Slider>
                                 <ButtonBack style={{ ...style.slideButton }}><ArrowBackIosIcon /></ButtonBack>
                                 <ButtonNext style={{ ...style.slideButton, right: '0%' }}><ArrowForwardIosIcon /></ButtonNext>
@@ -184,8 +195,8 @@ export function FullDossier({ setPage }) {
                     </Box>
                 </Box>
 
-                <Box style={style.buttons}>
-                    <Button style={style.backButton} onClick={() => setPage('mainPage')}>Назад</Button>
+                <Box>
+                    <Button size='small' style={style.backButton} onClick={() => setPage('mainPage')}>Назад</Button>
                 </Box>
             </Box>
         </Box>

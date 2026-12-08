@@ -32,36 +32,25 @@ const style = {
     openButton: {
         color: '#4AA329'
     },
-    loadingText: {
-        color: '#3BDA00',
-        fontFamily: 'monospace'
-    },
     contentWrapper: {
+        backgroundImage: `url(${desktopImage.src})`,
+        backgroundSize: 'cover',
+        backgroundRepeat: 'no-repeat',
+        backgroundPosition: 'center',
         overflow: 'auto',
-        flexWrap: 'nowrap',
+        flexWrap: 'wrap',
+        alignContent: 'start',
         fontFamily: 'monospace',
         width: '100%',
         height: '100%',
         display: 'flex',
-        flexDirection: 'row',
+        flexDirection: 'column',
         alignItems: 'flex-start',
         margin: 'auto',
         '&::-webkit-scrollbar': {
             display: 'none'
         },
     },
-    information: {
-        padding: '10px'
-    },
-    desktop: {
-        backgroundImage: `url(${desktopImage.src})`,
-        backgroundSize: 'cover',
-        backgroundRepeat: 'no-repeat',
-        backgroundPosition: 'center',
-        height: '100%',
-        width: '100%',
-        position: 'relative'
-    }
 }
 
 export const PrivatMonitor = () => {
@@ -85,12 +74,12 @@ export const PrivatMonitor = () => {
                 disableScrollLock={true}
             >
                 <Box sx={style.monitor}>
-                    <Box sx={style.desktop} id={'desktop'}>
+                    <Box sx={style.contentWrapper} id={'desktop'}>
                         <Directory dirName={'FP'} DirContent=<FunctionalContent /> />
                         <Directory dirName={'CSS'} DirContent=<CssContent /> />
                         <Directory dirName={'typescript'} />
                         <Directory dirName={'Redux'} DirContent=<ReduxContent /> />
-                        <Directory dirName={'Домашки акадкмии'} DirContent=<AcademyHomeworks />/>
+                        <Directory dirName={'Домашки академии'} DirContent=<AcademyHomeworks />/>
                         <Directory dirName={'Разные функции'} DirContent=<SomeFunctions />/>
                         <Directory dirName={'ThreeJS'} DirContent=<ThreeJSContent />/>
                     </Box>
